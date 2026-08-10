@@ -4,6 +4,11 @@
 
 This project predicts house prices using Machine Learning techniques. It covers the complete ML workflow including data preprocessing, exploratory data analysis, feature engineering, model training, evaluation, visualization, and business insights.
 
+**The Extension of this is "AI_property_Advisor" which can answer the questions using Route Learning**
+
+**Check it out Here:**
+"https://colab.research.google.com/drive/1ERnGpWtMnEwVmv661lnZG0VxHZZWyhpu?usp=sharing"
+
 The project was developed using Python in Jupyter Notebook and follows an end-to-end data science pipeline.
 
 🎯 Objectives
